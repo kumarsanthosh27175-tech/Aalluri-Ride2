@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#071110" />
+  <title>ALLURI RIDE | Rural Mobility</title>
+  <link rel="icon" type="image/jpeg" href="images/alluri-logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=14" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="bg-alluri-photo"></div>
+    <div class="bg-orb orb-emerald"></div>
+    <div class="bg-orb orb-amber"></div>
+    <div class="bg-orb orb-teal"></div>
+    <div class="bg-topo"></div>
+    <div class="bg-grain"></div>
+  </div>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="ALLURI RIDE home">
+        <span class="brand-mark"><img src="images/alluri-logo.jpg" alt="ALLURI RIDE Logo" class="brand-logo-img" /></span>
+        <span class="brand-copy"><strong>ALLURI RIDE</strong><small>RURAL MOBILITY</small></span>
+      </a>
+      <div class="side-label" data-i18n="workspace">WORKSPACE</div>
+      <nav class="nav-list">
+        <button class="nav-link active" data-view="home"><span class="nav-icon">⌂</span><span data-i18n="overview">Overview</span></button>
+        <button class="nav-link" data-view="book"><span class="nav-icon">＋</span><span data-i18n="bookRide">Book a ride</span></button>
+        <button class="nav-link" data-view="trips"><span class="nav-icon">▤</span><span data-i18n="myBookings">My bookings</span></button>
+        <button class="nav-link" data-view="driver"><span class="nav-icon">◈</span><span data-i18n="driverHub">Driver hub</span></button>
+        <button class="nav-link" data-view="admin"><span class="nav-icon">▦</span><span data-i18n="adminPanel">Admin panel</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card"><div class="help-icon">✦</div><strong data-i18n="needHelp">Need a ride?</strong><p data-i18n="helpText">Your village. Your route. Your ride.</p><a href="#support" data-i18n="contactSupport">Contact support ↗</a></div>
+        <div class="profile-mini"><div class="avatar">SK</div><div><strong>Santhosh Kumar travels</strong><small data-i18n="demoAccount">Demo account</small></div><span class="online-dot"></span></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Toggle menu">☰</button>
+        <div class="breadcrumb"><span data-i18n="platform">Platform</span><b>/</b><strong id="currentSection">Overview</strong></div>
+        <div class="top-actions">
+          <span class="location-pill"><span>⌖</span> <span data-i18n="agencyRegion">Alluri Region</span></span>
+          <button class="voice-nav-btn" id="voiceNavBtn" type="button" aria-label="Voice Assistant">🎙 <span data-i18n="voiceBtnLabel">Voice</span></button>
+          <button class="language-btn" id="languageToggle" aria-label="Switch language">తెలుగు</button>
+          <button class="icon-btn" id="notificationBtn" aria-label="Notifications">♧<i></i></button>
+          <div class="top-avatar">SK</div>
+        </div>
+      </header>
+
+      <div class="content-wrap">
+        <section class="view active" id="view-home">
+          <div class="welcome-row">
+            <div class="welcome-copy">
+              <div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="mobilityMadeSimple">MOBILITY MADE SIMPLE</span></div>
+              <h1><span data-i18n="hello">Hello, Santhosh.</span><br><em data-i18n="whereTo">Where are you going?</em></h1>
+              <p class="muted" data-i18n="heroSub">Reliable rides for every village road and every journey ahead.</p>
+            </div>
+            <div class="welcome-side">
+              <div class="date-chip"><span>◷</span><span id="todayLabel">Today</span></div>
+              <div class="corridor-mini-note"><i class="live-pulse"></i><span data-i18n="nowServing">NOW SERVING ALLURI AREAS</span></div>
+            </div>
+          </div>
+
+          <div class="hero-card hero-with-photo">
+            <div class="hero-bg-photo" aria-hidden="true">
+              <div class="hero-bg-layer"></div>
+              <div class="highway-motion-fx">
+                <div class="highway-lane lane-a"></div>
+                <div class="highway-lane lane-b"></div>
+                <div class="highway-lane lane-c"></div>
+              </div>
+              <div class="hero-headlight-flares">
+                <span class="hl-flare hl-car"></span>
+                <span class="hl-flare hl-jeep"></span>
+                <span class="hl-flare hl-auto"></span>
+                <span class="hl-flare hl-bus"></span>
+              </div>
+            </div>
+            <div class="hero-content">
+              <span class="hero-tag"><span class="pulse"></span><span data-i18n="nowServing">NOW SERVING AGENCY AREAS</span></span>
+              <h2 data-i18n="heroTitle">Your journey<br>starts <em>closer.</em></h2>
+              <p data-i18n="heroText">Book a shared seat or reserve an entire vehicle. Travel on your time, your way.</p>
+              <div class="hero-cta-row">
+                <button class="primary-btn" data-go="book"><span data-i18n="startBooking">Start booking</span><b>↗</b></button>
+                <button class="ghost-btn" data-booktype="vehicle"><span data-i18n="fullVehicle">Full vehicle</span> <span>→</span></button>
+              </div>
+              <div class="hero-metrics">
+                <div class="hero-metric"><strong>45+</strong><span data-i18n="metricVillages">Villages Connected</span></div>
+                <div class="hero-metric"><strong>₹180</strong><span data-i18n="metricStartFare">Starting Fare</span></div>
+                <div class="hero-metric"><strong>24/7</strong><span data-i18n="metricSupport">Local Dispatch</span></div>
+              </div>
+            </div>
+            <div class="hero-marquee" aria-hidden="true">
+              <div class="hero-marquee-track">
+                <span><img class="vehicle-marquee-thumb" src="images/vehicle-jeep.jpg" alt="" /> Jeep: Paderu → Chintapalli (38 km)</span>
+                <span><img class="vehicle-marquee-thumb" src="images/vehicle-bus.jpg" alt="" /> Bus: Paderu → Araku (48 km)</span>
+                <span><img class="vehicle-marquee-thumb" src="images/vehicle-auto.jpg" alt="" /> Auto: Sileru → Donkarai (22 km)</span>
+                <span><img class="vehicle-marquee-thumb" src="images/vehicle-car.jpg" alt="" /> Car: Paderu → GK Veedhi (58 km)</span>
+                <span><img class="vehicle-marquee-thumb" src="images/vehicle-bus.jpg" alt="" /> Bus: Paderu → Dharakonda (78 km)</span>
+                <span><img class="vehicle-marquee-thumb" src="images/vehicle-auto.jpg" alt="" /> Auto: Paderu → Ananthagiri (52 km)</span>
+                <span><img class="vehicle-marquee-thumb" src="images/vehicle-bus.jpg" alt="" /> Bus: Paderu → Rampachodavaram (165 km)</span>
+                <span><img class="vehicle-marquee-thumb" src="images/vehicle-jeep.jpg" alt="" /> Jeep: Paderu → Sileru (105 km)</span>
+                <span><img class="vehicle-marquee-thumb" src="images/vehicle-jeep.jpg" alt="" /> Jeep: Paderu → Chintapalli (38 km)</span>
+                <span><img class="vehicle-marquee-thumb" src="images/vehicle-bus.jpg" alt="" /> Bus: Paderu → Araku (48 km)</span>
+                <span><img class="vehicle-marquee-thumb" src="images/vehicle-auto.jpg" alt="" /> Auto: Sileru → Donkarai (22 km)</span>
+                <span><img class="vehicle-marquee-thumb" src="images/vehicle-car.jpg" alt="" /> Car: Paderu → GK Veedhi (58 km)</span>
+                <span><img class="vehicle-marquee-thumb" src="images/vehicle-bus.jpg" alt="" /> Bus: Paderu → Dharakonda (78 km)</span>
+                <span><img class="vehicle-marquee-thumb" src="images/vehicle-auto.jpg" alt="" /> Auto: Paderu → Ananthagiri (52 km)</span>
+                <span><img class="vehicle-marquee-thumb" src="images/vehicle-bus.jpg" alt="" /> Bus: Paderu → Rampachodavaram (165 km)</span>
+                <span><img class="vehicle-marquee-thumb" src="images/vehicle-jeep.jpg" alt="" /> Jeep: Paderu → Sileru (105 km)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="corridor-strip">
+            <div class="corridor-head">
+              <span class="eyebrow" data-i18n="popularRoutes">POPULAR ROUTES</span>
+              <small data-i18n="tapRouteHint">Tap a corridor to pre-fill booking</small>
+            </div>
+            <div class="corridor-list">
+              <button class="corridor-chip" type="button" data-route-from="Paderu" data-route-to="Chintapalli"><span>Paderu → Chintapalli</span><b>38 km · ↗</b></button>
+              <button class="corridor-chip" type="button" data-route-from="Paderu" data-route-to="GK Veedhi"><span>Paderu → GK Veedhi</span><b>58 km · ↗</b></button>
+              <button class="corridor-chip" type="button" data-route-from="Paderu" data-route-to="Dharakonda"><span>Paderu → Dharakonda</span><b>78 km · ↗</b></button>
+              <button class="corridor-chip" type="button" data-route-from="Paderu" data-route-to="Araku"><span>Paderu → Araku</span><b>48 km · ↗</b></button>
+              <button class="corridor-chip" type="button" data-route-from="Paderu" data-route-to="Ananthagiri"><span>Paderu → Ananthagiri</span><b>52 km · ↗</b></button>
+              <button class="corridor-chip" type="button" data-route-from="Paderu" data-route-to="Rampachodavaram"><span>Paderu → Rampachodavaram</span><b>165 km · ↗</b></button>
+              <button class="corridor-chip" type="button" data-route-from="Paderu" data-route-to="Sileru"><span>Paderu → Sileru</span><b>105 km · ↗</b></button>
+              <button class="corridor-chip" type="button" data-route-from="Sileru" data-route-to="Donkarai"><span>Sileru → Donkarai</span><b>22 km · ↗</b></button>
+            </div>
+          </div>
+
+          <div class="quick-track-bar panel">
+            <div class="quick-track-copy">
+              <span class="eyebrow" data-i18n="findTrackTitle">FIND & TRACK YOUR RIDE</span>
+              <p data-i18n="findTrackSub">Enter Booking ID (e.g. AR-123456) or 10-digit mobile number to track live status.</p>
+            </div>
+            <form class="quick-track-form" id="homeTrackForm">
+              <input id="homeTrackInput" type="text" placeholder="Booking ID (AR-...) or Phone Number" />
+              <button class="primary-btn small-btn" type="submit"><span data-i18n="trackNowBtn">Find & Track</span><b>↗</b></button>
+            </form>
+          </div>
+
+          <div class="map-weather-grid">
+            <div class="panel route-map-panel">
+              <div class="panel-head-row">
+                <div>
+                  <span class="eyebrow" data-i18n="routeMapTitle">ALLURI RIDE MAP</span>
+                  <h3 data-i18n="routeMapHeading">ASR Ghat Network & Directions</h3>
+                </div>
+                <select id="homeMapRouteSelect" class="filter-select">
+                  <option value="Paderu|Araku">Paderu → Araku (48 km)</option>
+                  <option value="Paderu|Chintapalli">Paderu → Chintapalli (38 km)</option>
+                  <option value="Paderu|GK Veedhi">Paderu → GK Veedhi (58 km)</option>
+                  <option value="Paderu|Dharakonda">Paderu → Dharakonda (78 km)</option>
+                  <option value="Paderu|Ananthagiri">Paderu → Ananthagiri (52 km)</option>
+                  <option value="Paderu|Rampachodavaram">Paderu → Rampachodavaram (165 km)</option>
+                  <option value="Paderu|Sileru">Paderu → Sileru (105 km)</option>
+                  <option value="Sileru|Donkarai">Sileru → Donkarai (22 km)</option>
+                  <option value="Chintapalli|Lambasingi">Chintapalli → Lambasingi (24 km)</option>
+                  <option value="Maredumilli|Rampachodavaram">Maredumilli → Rampachodavaram (28 km)</option>
+                </select>
+              </div>
+              <div class="svg-corridor-map">
+                <svg viewBox="0 0 680 175" class="agency-map-svg" aria-label="Agency Region Route Map">
+                  <path d="M 45 130 Q 125 90, 200 100 T 335 76 T 470 50 T 620 88" fill="none" stroke="rgba(255,122,61,0.35)" stroke-width="5" stroke-linecap="round" />
+                  <path d="M 45 130 Q 125 90, 200 100 T 335 76 T 470 50 T 620 88" fill="none" stroke="#ff7a3d" stroke-width="2.5" stroke-dasharray="6 6" />
+                  <path d="M 45 130 Q 150 155, 295 142 T 465 135 T 595 142" fill="none" stroke="rgba(52,211,153,0.45)" stroke-width="2.5" stroke-dasharray="4 4" />
+                  <g class="map-node" data-map-town="Donkarai" tabindex="0"><circle cx="45" cy="130" r="8" /><text x="45" y="158">Donkarai</text></g>
+                  <g class="map-node" data-map-town="Sileru" tabindex="0"><circle cx="122" cy="108" r="8" /><text x="122" y="88">Sileru</text></g>
+                  <g class="map-node" data-map-town="Dharakonda" tabindex="0"><circle cx="205" cy="142" r="8" /><text x="205" y="164">Dharakonda</text></g>
+                  <g class="map-node" data-map-town="GK Veedhi" tabindex="0"><circle cx="220" cy="96" r="8" /><text x="220" y="76">GK Veedhi</text></g>
+                  <g class="map-node" data-map-town="Chintapalli" tabindex="0"><circle cx="305" cy="136" r="8" /><text x="305" y="162">Chintapalli</text></g>
+                  <g class="map-node active" data-map-town="Paderu" tabindex="0"><circle cx="340" cy="76" r="10" /><text x="340" y="54">Paderu</text></g>
+                  <g class="map-node active" data-map-town="Araku" tabindex="0"><circle cx="470" cy="50" r="9" /><text x="470" y="30">Araku</text></g>
+                  <g class="map-node" data-map-town="Ananthagiri" tabindex="0"><circle cx="565" cy="70" r="8" /><text x="565" y="48">Ananthagiri</text></g>
+                  <g class="map-node" data-map-town="Rampachodavaram" tabindex="0"><circle cx="475" cy="138" r="8" /><text x="475" y="164">Rampachodavaram</text></g>
+                </svg>
+              </div>
+              <div class="live-map-embed-wrap">
+                <iframe id="homeMapFrame" title="Alluri Agency Route Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Paderu+to+Araku+Valley&t=&z=10&ie=UTF8&iwloc=&output=embed"></iframe>
+              </div>
+              <div class="map-meta-bar">
+                <span id="homeMapMeta">Paderu → Araku • ~48 km • ~1 hr 15 min Ghat Road</span>
+                <a id="homeMapExtLink" href="https://www.google.com/maps/dir/?api=1&origin=Paderu,Andhra+Pradesh&destination=Araku+Valley,Andhra+Pradesh" target="_blank" rel="noopener noreferrer">Open Google Maps ↗</a>
+              </div>
+            </div>
+
+            <div class="panel weather-panel">
+              <div class="panel-head-row">
+                <div>
+                  <span class="eyebrow" data-i18n="weatherTitle">WEATHER CONDITION</span>
+                  <h3 data-i18n="weatherHeading">Live Valley Weather</h3>
+                </div>
+                <select id="weatherTownSelect" class="filter-select">
+                  <option value="Paderu">Paderu</option>
+                  <option value="Chintapalli">Chintapalli</option>
+                  <option value="GK Veedhi">GK Veedhi</option>
+                  <option value="Dharakonda">Dharakonda</option>
+                  <option value="Araku">Araku Valley</option>
+                  <option value="Ananthagiri">Ananthagiri</option>
+                  <option value="Rampachodavaram">Rampachodavaram</option>
+                  <option value="Sileru">Sileru</option>
+                  <option value="Donkarai">Donkarai</option>
+                  <option value="Lambasingi">Lambasingi</option>
+                  <option value="Maredumilli">Maredumilli</option>
+                </select>
+              </div>
+              <div class="weather-hero">
+                <div class="weather-temp-wrap">
+                  <span class="weather-icon" id="weatherIcon">⛅</span>
+                  <div>
+                    <strong class="weather-temp" id="weatherTemp">22°C</strong>
+                    <span class="weather-cond" id="weatherCondition">Pleasant Hill Breeze</span>
+                  </div>
+                </div>
+                <button type="button" class="outline-btn" id="refreshWeatherBtn">↻ Sync</button>
+              </div>
+              <div class="weather-stats">
+                <div class="weather-stat"><small data-i18n="windLabel">Wind</small><strong id="weatherWind">11 km/h</strong></div>
+                <div class="weather-stat"><small data-i18n="humidityLabel">Humidity</small><strong id="weatherHumidity">74%</strong></div>
+                <div class="weather-stat"><small data-i18n="visibilityLabel">Ghat Visibility</small><strong id="weatherVisibility">Clear • Good</strong></div>
+              </div>
+              <div class="weather-advisory" id="weatherAdvisory">
+                <strong>🚗 Road Advisory:</strong>
+                <span>Good visibility across Paderu ghat roads. Morning mist clears by 8:00 AM.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-heading"><div><span class="eyebrow" data-i18n="quickAccess">QUICK ACCESS</span><h2 data-i18n="yourRideYourWay">Your ride, your way</h2></div><button class="text-btn" data-go="book" data-i18n="viewAllOptions">View all options ↗</button></div>
+          <div class="quick-grid">
+            <button class="quick-card card-seat" data-booktype="seat"><span class="quick-icon orange">♙</span><span class="quick-title" data-i18n="sharedSeat">Shared seat</span><small data-i18n="sharedDesc">Book one or more seats</small><em class="quick-pill" data-i18n="sharedTag">From ₹180</em><b>↗</b></button>
+            <button class="quick-card card-vehicle" data-booktype="vehicle"><span class="quick-icon dark">▣</span><span class="quick-title" data-i18n="fullVehicle">Full vehicle</span><small data-i18n="fullDesc">Reserve a private ride</small><em class="quick-pill" data-i18n="fullTag">Up to 12 Guests</em><b>↗</b></button>
+            <button class="quick-card card-track" data-go="trips"><span class="quick-icon pale">◷</span><span class="quick-title" data-i18n="trackRide">Track a booking</span><small data-i18n="trackDesc">See your trip details</small><em class="quick-pill" data-i18n="trackTag">Live History</em><b>↗</b></button>
+          </div>
+
+          <div class="section-heading compact"><div><span class="eyebrow" data-i18n="serviceNetwork">SERVICE NETWORK</span><h2 data-i18n="travelOptions">Travel options</h2></div><span class="muted small" data-i18n="chooseVehicle">Choose what moves you</span></div>
+          <div class="vehicle-grid">
+            <button class="vehicle-card" type="button" data-select-vehicle="Jeep">
+              <div class="vehicle-photo-wrap"><img src="images/vehicle-jeep.jpg" alt="4x4 Hill Jeep" loading="lazy" /><span>4x4 Hill</span></div>
+              <div class="vehicle-card-body"><div><strong data-i18n="jeep">Jeep</strong><small data-i18n="jeepDesc">Rugged village routes</small></div><span>↗</span></div>
+            </button>
+            <button class="vehicle-card" type="button" data-select-vehicle="Car">
+              <div class="vehicle-photo-wrap"><img src="images/vehicle-car.jpg" alt="Private SUV Car" loading="lazy" /><span>AC SUV</span></div>
+              <div class="vehicle-card-body"><div><strong data-i18n="car">Car</strong><small data-i18n="carDesc">Comfortable private trips</small></div><span>↗</span></div>
+            </button>
+            <button class="vehicle-card" type="button" data-select-vehicle="Auto">
+              <div class="vehicle-photo-wrap"><img src="images/vehicle-auto.jpg?v=2" alt="Agency Ride Premium Auto Rickshaw" loading="lazy" /><span>Village Auto</span></div>
+              <div class="vehicle-card-body"><div><strong data-i18n="auto">Auto</strong><small data-i18n="autoDesc">Short-distance travel</small></div><span>↗</span></div>
+            </button>
+            <button class="vehicle-card" type="button" data-select-vehicle="Bus">
+              <div class="vehicle-photo-wrap"><img src="images/vehicle-bus.jpg?v=2" alt="Agency Ride Private Luxury Coach Bus" loading="lazy" /><span>Private Coach</span></div>
+              <div class="vehicle-card-body"><div><strong data-i18n="bus">Private Bus</strong><small data-i18n="busDesc">Luxury AC & express coaches</small></div><span>↗</span></div>
+            </button>
+          </div>
+
+          <div class="section-heading compact">
+            <div><span class="eyebrow" data-i18n="privateBusEyebrow">PRIVATE COACH LOGS</span><h2 data-i18n="privateBusHeading">Private Bus Departures & Fleet Logs</h2></div>
+            <select id="privateBusFilter" class="filter-select">
+              <option value="all">All Coaches</option>
+              <option value="Boarding">Boarding Now</option>
+              <option value="Scheduled">Scheduled</option>
+              <option value="In Transit">In Transit</option>
+            </select>
+          </div>
+          <div class="bus-log-grid" id="homePrivateBusLogs"></div>
+
+          <div class="highlights-grid">
+            <div class="highlight-card">
+              <span class="highlight-num">01</span>
+              <h3 data-i18n="localFirst">Local routes. Local drivers.</h3>
+              <p data-i18n="localText">Designed around the transport needs of Agency communities.</p>
+            </div>
+            <div class="highlight-card">
+              <span class="highlight-num">02</span>
+              <h3 data-i18n="transparentFaresTitle">Transparent estimates</h3>
+              <p data-i18n="transparentFaresDesc">Preview route fare ranges before confirming your seat or private cab.</p>
+            </div>
+            <div class="highlight-card">
+              <span class="highlight-num">03</span>
+              <h3 data-i18n="bilingualTitle">English & తెలుగు</h3>
+              <p data-i18n="bilingualDesc">Switch languages anytime across booking, driver hub, and trip history.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="view" id="view-book">
+          <div class="page-heading"><div><span class="eyebrow" data-i18n="planYourTrip">PLAN YOUR TRIP</span><h1 data-i18n="bookYourRide">Book your ride</h1><p class="muted" data-i18n="bookSub">A few details, and your next journey is underway.</p></div><span class="step-label">01 <i>/</i> 02</span></div>
+          <div class="booking-layout">
+            <div class="booking-main panel">
+              <div class="booking-tabs"><button class="booking-tab active" data-type="seat"><span>♙</span><span data-i18n="seatBooking">Seat booking</span></button><button class="booking-tab" data-type="vehicle"><span>▣</span><span data-i18n="vehicleBooking">Full vehicle</span></button></div>
+              <form id="bookingForm">
+                <div class="form-section-title"><span>01</span><div><strong data-i18n="routeDetails">Route details</strong><small data-i18n="routeSub">Where should we pick you up?</small></div></div>
+                <div class="form-grid">
+                  <label class="field"><span data-i18n="pickup">Pickup location</span><input id="pickup" required placeholder="e.g. Paderu" /><small data-i18n="pickupHint">Enter your village or town</small></label>
+                  <label class="field"><span data-i18n="drop">Drop location</span><input id="drop" required placeholder="e.g. Araku" /></label>
+                  <label class="field"><span data-i18n="travelDate">Travel date</span><input id="travelDate" type="date" required /></label>
+                  <label class="field"><span data-i18n="preferredTime">Preferred time</span><select id="travelTime"><option value="06:00 AM">06:00 AM</option><option value="08:00 AM">08:00 AM</option><option value="10:00 AM">10:00 AM</option><option value="12:00 PM">12:00 PM</option><option value="02:00 PM">02:00 PM</option><option value="04:00 PM">04:00 PM</option><option value="06:00 PM">06:00 PM</option></select></label>
+                </div>
+                <div class="form-section-title space-top"><span>02</span><div><strong data-i18n="ridePreferences">Ride preferences</strong><small data-i18n="rideSub">Select the vehicle and passenger count.</small></div></div>
+                <div class="form-grid">
+                  <label class="field"><span data-i18n="vehicleType">Vehicle type</span><select id="vehicleType"><option>Jeep</option><option>Car</option><option>Auto</option><option>Bus</option><option>Van</option></select></label>
+                  <label class="field" id="seatCountWrap"><span data-i18n="seats">Number of seats</span><select id="seatCount"><option value="1">1 seat</option><option value="2">2 seats</option><option value="3">3 seats</option><option value="4">4 seats</option><option value="5">5 seats</option><option value="6">6 seats</option></select></label>
+                  <label class="field hidden" id="passengerCountWrap"><span data-i18n="passengers">Passengers</span><select id="passengerCount"><option value="2">2 passengers</option><option value="3">3 passengers</option><option value="4">4 passengers</option><option value="5">5 passengers</option><option value="6">6 passengers</option><option value="7">7 passengers</option><option value="8">8 passengers</option><option value="10">10 passengers</option><option value="12">12 passengers</option></select></label>
+                  <label class="field"><span data-i18n="yourName">Your name</span><input id="customerName" required placeholder="Enter your full name" /></label>
+                  <label class="field"><span data-i18n="phoneNumber">Mobile number</span><input id="customerPhone" required inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number" /></label>
+                </div>
+                <div class="form-section-title space-top"><span>03</span><div><strong data-i18n="paymentMethod">Payment method</strong><small data-i18n="paymentSub">Choose how you would like to pay.</small></div></div>
+                <div class="payment-options"><label class="payment-option selected"><input type="radio" name="payment" value="Cash" checked><span class="pay-icon">₹</span><span><b data-i18n="cash">Cash</b><small data-i18n="payAtRide">Pay directly to driver</small></span><i>✓</i></label><label class="payment-option"><input type="radio" name="payment" value="Online"><span class="pay-icon">⌁</span><span><b data-i18n="online">Online payment</b><small data-i18n="onlineDemo">UPI QR • PhonePe / GPay / Paytm</small></span><i>✓</i></label></div>
+
+                <div class="online-qr-panel hidden" id="onlineQrPanel">
+                  <div class="qr-card-frame">
+                    <img src="images/upi-qr.jpg" alt="HDFC Bank - 4616 UPI QR Code (7672080866-2@ybl)" class="upi-qr-img" />
+                  </div>
+                  <div class="qr-details-col">
+                    <div class="qr-bank-tag">🏦 HDFC Bank - 4616</div>
+                    <strong class="qr-upi-title" data-i18n="scanQrTitle">Scan & Pay via UPI QR</strong>
+                    <div class="qr-upi-id-row">
+                      <span>UPI ID: <b id="upiIdText">7672080866-2@ybl</b></span>
+                      <button type="button" class="outline-btn" id="copyUpiBtn">Copy ID</button>
+                    </div>
+                    <p class="qr-hint" data-i18n="qrHint">Pay using PhonePe, Google Pay, Paytm or BHIM and optionally enter your UTR reference below.</p>
+                    <div class="qr-action-row">
+                      <a id="upiDeepLink" class="outline-btn upi-app-link" href="upi://pay?pa=7672080866-2@ybl&pn=ALLURI%20RIDE&cu=INR">Open UPI App ↗</a>
+                      <input id="upiRefInput" type="text" placeholder="UTR / Ref No. (Optional)" />
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-actions"><span class="secure-note">◇ <span data-i18n="demoNote">Cash or UPI QR payment supported</span></span><button class="primary-btn" type="submit"><span data-i18n="confirmBooking">Confirm booking</span><b>↗</b></button></div>
+              </form>
+            </div>
+            <aside class="booking-aside">
+              <div class="aside-card route-preview">
+                <span class="eyebrow" data-i18n="tripPreview">TRIP PREVIEW</span>
+                <h3 data-i18n="journeySummary">Your journey</h3>
+                <div class="route-line"><div class="route-point"><i class="point start"></i><div><small data-i18n="from">FROM</small><strong id="previewPickup">Pickup location</strong></div></div><div class="route-point"><i class="point end"></i><div><small data-i18n="to">TO</small><strong id="previewDrop">Drop location</strong></div></div></div>
+                <div class="preview-meta"><span data-i18n="estimatedFare">Estimated fare</span><strong id="fareEstimate">₹ 250 – 400</strong></div>
+                <div class="book-map-box">
+                  <div class="book-map-head">
+                    <span id="bookRouteDistance">🗺️ Route Map Preview</span>
+                    <a id="bookDirectionsLink" href="https://www.google.com/maps/dir/?api=1&origin=Paderu,Andhra+Pradesh&destination=Araku+Valley,Andhra+Pradesh" target="_blank" rel="noopener noreferrer">Directions ↗</a>
+                  </div>
+                  <iframe id="bookMapFrame" title="Trip Route Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Paderu+to+Araku+Valley&t=&z=10&ie=UTF8&iwloc=&output=embed"></iframe>
+                </div>
+                <div class="book-weather-pill" id="bookWeatherBadge">⛅ Route Weather: 22°C • Clear Road</div>
+                <small class="fine-print" data-i18n="fareDisclaimer">Indicative demo estimate. Final fare is agreed with the driver.</small>
+              </div>
+              <div class="aside-card why-card"><div class="why-icon">✦</div><strong data-i18n="localFirst">Local routes. Local drivers.</strong><p data-i18n="localText">Designed around the transport needs of Agency communities.</p></div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="view" id="view-trips">
+          <div class="page-heading"><div><span class="eyebrow" data-i18n="yourJourney">YOUR JOURNEY</span><h1 data-i18n="bookingHistory">Booking history</h1><p class="muted" data-i18n="bookingHistorySub">Your upcoming and previous rides in one place.</p></div><button class="primary-btn small-btn" data-go="book"><span data-i18n="newBooking">New booking</span><b>＋</b></button></div>
+          <div class="panel track-panel">
+            <div class="panel-head-row">
+              <div>
+                <span class="eyebrow" data-i18n="trackSectionEyebrow">FIND & TRACK RIDE</span>
+                <h3 data-i18n="trackSectionTitle">Search by Booking ID, Mobile Number, or Village</h3>
+              </div>
+            </div>
+            <form class="track-search-bar" id="trackSearchForm">
+              <input id="trackSearchInput" type="text" placeholder="Enter Booking ID (e.g. AR-123456), phone, or route..." />
+              <button type="submit" class="primary-btn small-btn"><span data-i18n="findBtn">Find Booking</span><b>⌕</b></button>
+              <button type="button" class="outline-btn" id="trackResetBtn" data-i18n="resetBtn">Reset</button>
+            </form>
+            <div id="trackResultBox" class="track-result-box hidden"></div>
+          </div>
+          <div class="stats-row"><div class="stat-card"><small data-i18n="totalBookings">Total bookings</small><strong id="totalBookings">0</strong><span data-i18n="allTime">All time</span></div><div class="stat-card"><small data-i18n="upcomingTrips">Upcoming trips</small><strong id="upcomingTrips">0</strong><span class="stat-positive" data-i18n="readyToGo">Ready to go</span></div><div class="stat-card"><small data-i18n="totalSpent">Estimated total</small><strong id="totalSpent">₹0</strong><span data-i18n="demoOnly">Demo records only</span></div></div>
+          <div class="panel table-panel"><div class="table-heading"><div><h3 data-i18n="recentBookings">Recent bookings</h3><p data-i18n="manageTrips">Manage your ride requests</p></div><select id="bookingFilter" class="filter-select"><option value="all">All bookings</option><option value="Upcoming">Upcoming</option><option value="Completed">Completed</option><option value="Cancelled">Cancelled</option></select></div><div class="table-scroll"><table><thead><tr><th data-i18n="bookingId">BOOKING ID</th><th data-i18n="route">ROUTE</th><th data-i18n="ride">RIDE</th><th data-i18n="date">DATE</th><th data-i18n="fare">FARE</th><th data-i18n="status">STATUS</th><th></th></tr></thead><tbody id="bookingRows"><tr class="empty-row"><td colspan="7">No bookings yet. Start by booking a ride.</td></tr></tbody></table></div></div>
+        </section>
+
+        <section class="view" id="view-driver">
+          <div class="page-heading"><div><span class="eyebrow" data-i18n="driverWorkspace">DRIVER WORKSPACE</span><h1 data-i18n="driverHubTitle">Driver hub</h1><p class="muted" data-i18n="driverHubSub">A simple space to manage your vehicle and trip requests.</p></div><span class="status-chip"><i></i><span data-i18n="demoMode">DEMO MODE</span></span></div>
+          <div class="driver-banner"><div><span class="eyebrow">AGENCY RIDE PARTNER</span><h2 data-i18n="driveWithUs">Drive local. Earn with purpose.</h2><p data-i18n="driverBannerText">Register your vehicle and help connect nearby communities.</p></div><div class="driver-banner-icon"><img src="images/vehicle-jeep.jpg" alt="Agency Ride Jeep Partner" class="driver-banner-photo" /></div></div>
+          <div class="driver-grid"><div class="panel driver-form-panel"><h3 data-i18n="driverRegistration">Driver registration</h3><p class="muted" data-i18n="driverFormSub">Add your details to the local demo directory.</p><form id="driverForm" class="stack-form"><label class="field"><span data-i18n="fullName">Full name</span><input id="driverName" required placeholder="Driver name"></label><label class="field"><span data-i18n="mobile">Mobile number</span><input id="driverPhone" required pattern="[0-9]{10}" maxlength="10" placeholder="10-digit number"></label><label class="field"><span data-i18n="vehicle">Vehicle</span><select id="driverVehicle"><option>Jeep</option><option>Car</option><option>Auto</option><option>Bus</option><option>Van</option></select></label><label class="field"><span data-i18n="vehicleNumber">Vehicle registration number</span><input id="vehicleNumber" required placeholder="e.g. AP 31 AB 1234"></label><label class="field"><span data-i18n="serviceRoute">Preferred service route</span><input id="serviceRoute" required placeholder="e.g. Paderu – Araku"></label><button class="primary-btn" type="submit"><span data-i18n="registerAsDriver">Register as driver</span><b>↗</b></button></form></div><div class="panel driver-info"><div class="driver-info-icon">◈</div><h3 data-i18n="partnerBenefits">Partner benefits</h3><ul><li data-i18n="benefitOne">Reach passengers looking for local transport</li><li data-i18n="benefitTwo">Manage trip requests in one place</li><li data-i18n="benefitThree">Support dependable rural mobility</li></ul><div class="notice"><b data-i18n="important">Important</b><p data-i18n="driverNotice">This is a frontend prototype. Driver verification and live trip dispatch are not connected.</p></div></div></div>
+          <div class="panel table-panel driver-list-panel"><div class="table-heading"><div><h3 data-i18n="registeredDrivers">Registered demo drivers</h3><p data-i18n="driverListSub">Drivers added on this browser</p></div></div><div class="table-scroll"><table><thead><tr><th data-i18n="driver">DRIVER</th><th data-i18n="vehicle">VEHICLE</th><th data-i18n="registration">REGISTRATION</th><th data-i18n="route">ROUTE</th><th data-i18n="status">STATUS</th></tr></thead><tbody id="driverRows"><tr class="empty-row"><td colspan="5">No driver registrations yet.</td></tr></tbody></table></div></div>
+        </section>
+
+        <section class="view" id="view-admin">
+          <div class="page-heading"><div><span class="eyebrow" data-i18n="controlCenter">CONTROL CENTER</span><h1 data-i18n="adminDashboard">Admin dashboard</h1><p class="muted" data-i18n="adminSub">A high-level view of this browser's demo activity.</p></div><span class="status-chip"><i></i><span data-i18n="localDemoData">LOCAL DEMO DATA</span></span></div>
+          <div class="admin-stats"><div class="admin-stat"><span>▤</span><small data-i18n="bookings">Bookings</small><strong id="adminBookings">0</strong><em data-i18n="allRequests">All ride requests</em></div><div class="admin-stat"><span>♙</span><small data-i18n="drivers">Drivers</small><strong id="adminDrivers">0</strong><em data-i18n="registeredPartners">Registered partners</em></div><div class="admin-stat"><span>₹</span><small data-i18n="bookingValue">Booking value</small><strong id="adminRevenue">₹0</strong><em data-i18n="estimatedOnly">Estimated only</em></div><div class="admin-stat"><span>◷</span><small data-i18n="pendingRequests">Pending requests</small><strong id="adminPending">0</strong><em data-i18n="awaitingAction">Awaiting action</em></div></div>
+          <div class="panel table-panel"><div class="table-heading"><div><h3 data-i18n="allRideRequests">All ride requests</h3><p data-i18n="adminBookingsSub">Review and update demo booking status.</p></div><button class="outline-btn" id="exportBtn">↓ <span data-i18n="exportCsv">Export CSV</span></button></div><div class="table-scroll"><table><thead><tr><th data-i18n="bookingId">BOOKING ID</th><th data-i18n="passenger">PASSENGER</th><th data-i18n="route">ROUTE</th><th data-i18n="ride">RIDE</th><th data-i18n="date">DATE</th><th data-i18n="status">STATUS</th><th data-i18n="action">ACTION</th></tr></thead><tbody id="adminRows"><tr class="empty-row"><td colspan="7">No ride requests available.</td></tr></tbody></table></div></div>
+          <div class="panel table-panel driver-list-panel">
+            <div class="table-heading">
+              <div>
+                <h3 data-i18n="privateBusAdminTitle">Private Bus Logs Manager</h3>
+                <p data-i18n="privateBusAdminSub">Log private coach departures, registration numbers & live boarding status.</p>
+              </div>
+            </div>
+            <form id="privateBusForm" class="stack-form private-bus-form">
+              <label class="field"><span>Operator / Travels Name</span><input id="busOperatorInput" required placeholder="e.g. AR Gold Travels" /></label>
+              <label class="field"><span>Bus Reg No.</span><input id="busRegInput" required placeholder="e.g. AP 39 PB 4499" /></label>
+              <label class="field"><span>Route</span><input id="busRouteInput" required placeholder="e.g. Paderu → Araku" /></label>
+              <label class="field"><span>Departure Time</span><input id="busTimeInput" required placeholder="e.g. 07:30 AM" /></label>
+              <label class="field"><span>Coach Tier</span><select id="busTierInput"><option>Luxury AC Seater</option><option>AC Sleeper Coach</option><option>Mini Executive Coach</option><option>Non-AC Pushback</option></select></label>
+              <label class="field"><span>Seats Available</span><input id="busSeatsInput" type="number" min="1" max="50" value="18" required /></label>
+              <button class="primary-btn" type="submit"><span>+ Add Private Bus Log</span><b>↗</b></button>
+            </form>
+            <div class="table-scroll" style="margin-top:16px;">
+              <table>
+                <thead><tr><th>OPERATOR LOGO &amp; BUS</th><th>REG NO.</th><th>ROUTE</th><th>DEPARTURE</th><th>TIER &amp; SEATS</th><th>STATUS</th><th>ACTION</th></tr></thead>
+                <tbody id="privateBusAdminRows"></tbody>
+              </table>
+            </div>
+          </div>
+          <div class="admin-footer-note"><span>ⓘ</span><p data-i18n="adminDisclaimer">Prototype note: This admin panel is not password protected. Do not use it to manage real passenger data.</p><button class="danger-link" id="clearDataBtn" data-i18n="clearDemoData">Clear demo data</button></div>
+        </section>
+
+        <footer class="footer" id="support"><span>© 2026 <b>AGENCY RIDE</b></span><span data-i18n="footerText">Built for better rural connections.</span><a href="mailto:hello@agencyride.example">hello@agencyride.example ↗</a></footer>
+      </div>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <button class="voice-fab" id="voiceFab" type="button" aria-label="Open Voice Assistant" title="Voice Assistant">
+    <span class="voice-fab-ring"></span>
+    <i>🎙</i>
+    <b data-i18n="voiceAssistTitle">Voice</b>
+  </button>
+  <div class="voice-panel hidden" id="voicePanel" role="dialog" aria-label="Alluri Ride Voice Assistant">
+    <div class="voice-panel-head">
+      <div>
+        <span class="eyebrow" data-i18n="voiceAssistTitle">VOICE ASSISTANT</span>
+        <strong id="voiceStatusLabel">Tap the mic and speak your route</strong>
+      </div>
+      <button type="button" class="modal-close voice-close-btn" id="voiceCloseBtn" aria-label="Close Voice Assistant">×</button>
+    </div>
+    <div class="voice-mic-row">
+      <button type="button" class="voice-mic-btn" id="voiceMicBtn">
+        <span>🎙</span>
+        <strong id="voiceMicText">Start Listening</strong>
+      </button>
+      <button type="button" class="outline-btn" id="voiceSpeakToggle" title="Toggle voice replies">🔊 Voice On</button>
+    </div>
+    <div class="voice-bubble" id="voiceTranscript">Say e.g. "Book Jeep from Paderu to Araku", "Check weather", "Track booking", or "Open QR".</div>
+    <div class="voice-reply hidden" id="voiceReply"></div>
+    <div class="voice-quick-chips">
+      <button type="button" class="voice-chip" data-voice-cmd="Book Jeep from Paderu to Araku">Paderu → Araku</button>
+      <button type="button" class="voice-chip" data-voice-cmd="Paderu to Sileru">Paderu → Sileru</button>
+      <button type="button" class="voice-chip" data-voice-cmd="Check weather condition">Weather</button>
+      <button type="button" class="voice-chip" data-voice-cmd="Open track booking">Track Ride</button>
+      <button type="button" class="voice-chip" data-voice-cmd="Switch to Telugu">తెలుగు</button>
+    </div>
+    <form class="voice-text-form" id="voiceTextForm">
+      <input id="voiceTextInput" type="text" placeholder="Or type a voice command..." />
+      <button type="submit" class="primary-btn small-btn">Go <b>↗</b></button>
+    </form>
+  </div>
+  <div class="modal-backdrop hidden" id="detailModal"><div class="modal"><button class="modal-close" id="closeModal">×</button><div class="modal-symbol">✓</div><span class="eyebrow" data-i18n="bookingConfirmed">BOOKING CONFIRMED</span><h2 data-i18n="youAreAllSet">You're all set!</h2><p class="muted" data-i18n="bookingSaved">Your demo booking has been saved in this browser.</p><div class="modal-booking-id" id="modalBookingId">AR-000001</div><div class="modal-route" id="modalRoute"></div><button class="primary-btn full-width" id="modalDone"><span data-i18n="viewMyBookings">View my bookings</span><b>↗</b></button></div></div>
+  <script src="script.js?v=6"></script>
+</body>
+</html>
